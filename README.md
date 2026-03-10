@@ -8,7 +8,7 @@
 [![YouTube Membership](https://img.shields.io/badge/YouTube-Become%20a%20Builder%20%26%20get%20perks-red?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCJFMlSxcvlZg5yZUYJT0Pug/join)
 [![Twitter Follow](https://img.shields.io/badge/Twitter-Follow%20@corbin__braun-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/corbin_braun)
 
-## 🎨 About This Project
+## 🎨 About This Project-nun about this project hoe
 
 **Gemini Thumbnail Editor** is an AI-powered image editing tool that revolutionizes how content creators design and edit thumbnails. Built with React and powered by Google's Gemini 2.5 Flash Image model, this application makes professional thumbnail creation accessible to everyone.
 
